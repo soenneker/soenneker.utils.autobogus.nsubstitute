@@ -16,8 +16,6 @@ public class NSubstituteAutoFakerBinder : AutoFakerBinder
     /// <param name="context">The context.</param>
     /// <param name="cachedType">The cached type.</param>
     /// <returns>The result of the operation.</returns>
-    [System.Diagnostics.CodeAnalysis.RequiresDynamicCode("Creating runtime proxies requires dynamic code and preserved constructor and method metadata.")]
-    [System.Diagnostics.CodeAnalysis.RequiresUnreferencedCode("Creating runtime proxies requires dynamic code and preserved constructor and method metadata.")]
     public override TType? CreateInstance<TType>(AutoFakerContext context, CachedType cachedType) where TType : default
     {
         if (cachedType.IsInterface || cachedType.IsAbstract)
